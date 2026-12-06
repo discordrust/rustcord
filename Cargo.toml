@@ -1,0 +1,9 @@
+[package]
+name = "rustcord-budget"
+version = "0.4.44"
+edition = "2021"
+description = "Memory footprint and Rencord theme profile checker for RustCord"
+
+[[bin]]
+name = "rustcord-check"
+path = "src/main.rs"

@@ -1,0 +1,5 @@
+[client]
+renderer = "egui"
+ram_target_mb = 100
+gif_cache_mb = 24
+theme = "dark-native"
